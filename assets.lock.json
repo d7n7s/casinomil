@@ -1,0 +1,68 @@
+{
+  "version": 2,
+  "groups": {
+    "models": {
+      "name": "Models",
+      "order": 10
+    }
+  },
+  "bundles": {},
+  "assets": {
+    "assets/models/baccarat_table.glb": {
+      "path": "/manus-storage/public/game/sha256/7e1fc18ac9bf08e44d842fed4eb254302235a9bfa4397eef6d0908c60c7ab9ab.glb",
+      "sha256": "sha256:7e1fc18ac9bf08e44d842fed4eb254302235a9bfa4397eef6d0908c60c7ab9ab",
+      "size": 880104,
+      "assetType": "model",
+      "groupId": "models"
+    },
+    "assets/models/blackjack_table.glb": {
+      "path": "/manus-storage/public/game/sha256/d5c399ebfed528872c9eaadf04afc48bfe6e9644cdabc97ebe8764a0ebaceaa8.glb",
+      "sha256": "sha256:d5c399ebfed528872c9eaadf04afc48bfe6e9644cdabc97ebe8764a0ebaceaa8",
+      "size": 756328,
+      "assetType": "model",
+      "groupId": "models"
+    },
+    "assets/models/casino_guest.glb": {
+      "path": "/manus-storage/public/game/sha256/096af660975f8ebb11c03c688e5ce93986089619e155ff36ba9a5415878ed44f.glb",
+      "sha256": "sha256:096af660975f8ebb11c03c688e5ce93986089619e155ff36ba9a5415878ed44f",
+      "size": 954068,
+      "assetType": "model",
+      "groupId": "models"
+    },
+    "assets/models/casino_guest_anim.glb": {
+      "path": "/manus-storage/public/game/sha256/d3b3a42916082ca8f7fcf481d14faba66ed1d4d472140e788fbe767a12d580ac.glb",
+      "sha256": "sha256:d3b3a42916082ca8f7fcf481d14faba66ed1d4d472140e788fbe767a12d580ac",
+      "size": 1359376,
+      "assetType": "model",
+      "groupId": "models"
+    },
+    "assets/models/casino_guest_rigged.glb": {
+      "path": "/manus-storage/public/game/sha256/44026c0486f517bfecf9e1cc1b1ddd328855f6aff4afb754074033d32c81075f.glb",
+      "sha256": "sha256:44026c0486f517bfecf9e1cc1b1ddd328855f6aff4afb754074033d32c81075f",
+      "size": 1104124,
+      "assetType": "model",
+      "groupId": "models"
+    },
+    "assets/models/poker_table.glb": {
+      "path": "/manus-storage/public/game/sha256/73e0b9189a5585dd06752e58084de5f9012174f5216e429542dd50578a782765.glb",
+      "sha256": "sha256:73e0b9189a5585dd06752e58084de5f9012174f5216e429542dd50578a782765",
+      "size": 893832,
+      "assetType": "model",
+      "groupId": "models"
+    },
+    "assets/models/roulette_table.glb": {
+      "path": "/manus-storage/public/game/sha256/0f3f75b3dadee431d2b73da66018fa8f43ba2b1254a40ae9ea22a03f2494b84a.glb",
+      "sha256": "sha256:0f3f75b3dadee431d2b73da66018fa8f43ba2b1254a40ae9ea22a03f2494b84a",
+      "size": 965496,
+      "assetType": "model",
+      "groupId": "models"
+    },
+    "assets/models/slot_machine.glb": {
+      "path": "/manus-storage/public/game/sha256/ebb8e348f90c3c090245d00641eb2c7110b1acf0a46b8da129312ced0ed53760.glb",
+      "sha256": "sha256:ebb8e348f90c3c090245d00641eb2c7110b1acf0a46b8da129312ced0ed53760",
+      "size": 899580,
+      "assetType": "model",
+      "groupId": "models"
+    }
+  }
+}
